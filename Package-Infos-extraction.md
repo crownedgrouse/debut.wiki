@@ -29,5 +29,5 @@ find /var/cache/apt/archives/ | xargs -n1 -I{} debut -I -f {} Package Version | 
 ```
 ### Search all .deb package with "erlang" string in description
 ```
-find /var/cache/apt/archives/ | xargs -n1 -I{} ./debut -I -f {} Package Description | xargs -L2 echo | grep -i erlang | cut -d ' ' -f 1
+find /var/cache/apt/archives/ | xargs -n1 -I{} debut -I -f {} Package Description | xargs -L2 echo | grep -i erlang | cut -d ' ' -f 1
 ```
