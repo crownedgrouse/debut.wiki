@@ -13,7 +13,7 @@ Usage: debut [-B] [-d <dir>] [-v <verbose>] [-h]
 
 ## Overview
 
-This option is mostly a wrapper of ![debbie](https://github.com/crownedgrouse/debbie) API and let you generate a Debian package from an usual Debian package directory structure on disk.
+This option is mostly a wrapper of [debbie](https://github.com/crownedgrouse/debbie) API and let you generate a Debian package from an usual Debian package directory structure on disk.
 
 This allow a nicer integration to your Makefile, erlang.mk or rebar post treatments, than ugly `erl -pa ... ` commands.
 
