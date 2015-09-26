@@ -1,4 +1,4 @@
-# Debian package creation
+# Debian package building
 
 ## Command line
 ```
