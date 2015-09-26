@@ -3,7 +3,7 @@
 ## Command line
 ```
 $> debut -B -h
-Usage: ./debut [-B] [-d <dir>] [-u <user>] [-g <group>] [-v <verbose>]
+Usage: debut [-B] [-d <dir>] [-u <user>] [-g <group>] [-v <verbose>]
                [-h]
 
 
