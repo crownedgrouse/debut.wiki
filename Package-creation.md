@@ -3,7 +3,9 @@
 ## Command line
 ```
 $> debut -B -h
-Usage: debut [-B] [-d <dir>] [-v <verbose>] [-h]
+Usage: ./debut [-B] [-d <dir>] [-u <user>] [-g <group>] [-v <verbose>]
+               [-h]
+
 
   -B, --build      Build Debian package
   -d, --directory  Directory
