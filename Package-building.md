@@ -28,7 +28,7 @@ Path to final .deb package created is printed on stdout, on success.
 
 ## Options
 UID/Name setting on data in package is using syntax `-u integer():string()` where left of ':' is UID, and right of ':' is user name.   
-Using "xxx" or ":xxx" will set only the user name. Uid in such case will be picked from (`-d`) root directory uid.   
+Using "xxx", ":xxx" or even "xxx:" will set only the user name. Uid in such case will be picked from (`-d`) root directory uid.   
 Same for `-g` option.
 
 ## Limitation
