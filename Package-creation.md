@@ -19,7 +19,7 @@ This option is mostly a wrapper of [debbie](https://github.com/crownedgrouse/deb
 
 This allow a nicer integration to your Makefile, erlang.mk or rebar post treatments, than ugly `erl -pa ... ` commands.
 
-On contrary of `debbie` API, the final `debian.deb` package is renamed to the usual Debian package format, from informations found in `control` file.
+On contrary of `debbie` API, the final `debian.deb` package is renamed to the usual Debian package name format, from informations found in `control` file.
 
 ## Output
 Path to final .deb package created is printed on stdout, on success.
