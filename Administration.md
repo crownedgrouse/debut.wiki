@@ -3,6 +3,12 @@ For several reasons, `debris`' users administration is not available remotely vi
 As the cookie is not secret in relx release (a simple `ps -edf` show it), administration need a secret password declared in `debris` configuration. Password will be interactively asked for permissions changes and cannot be given in the command line for obvious security reasons.
 
 ### Show informations on user
+Informations on users can be shown with arguments `-A -i` and optional arguments restricting results.
+
+Show information on any repository
+```
+debut -A -i
+```
 Show information on any repository for user `johndoe`
 ```
 debut -A -i -u johndoe
