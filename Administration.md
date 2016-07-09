@@ -20,7 +20,7 @@ debut -A -i -u johndoe -r myrepo
 ### Set access and rights
 Access can be enabled with arguments `-A -e ` and disabled with `-A -d` .
 
-Rights can be set with arguments ` -l x` where `x` can be `a`, `w`, `r` for respectively administration, write access and read-only access.
+Rights can be set with arguments `-A -l x` where `x` can be `a`, `w`, `r` for respectively administration, write access and read-only access.
 
 Other arguments `-u user` and ` -r repository` let you apply those credentials on one or several targets.
 
@@ -35,7 +35,7 @@ debut -A -u johndoe -d -l r
 ```
 Enable access to user `johndoe` on one repository only, and change rights to write access
 ```
-debut -A -u johndoe -e -r myrepo
+debut -A -u johndoe -e -r myrepo -l w
 ```
 Set read-only access to any user of repository `myrepo`
 ```
