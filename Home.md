@@ -16,9 +16,10 @@ For example, help for repository management is ` -M -h `
 
 ```
 $> debut -h
-Usage: debut [-V] [-B] [-I] [-M] [-h]
+Usage: debut [-V] [-A] [-B] [-I] [-M] [-h]
 
   -V, --version  Version
+  -A, --admin    Administration
   -B, --build    Build Debian package
   -I, --info     Get info from Debian package
   -M, --manage   Manage Debian repository
