@@ -7,7 +7,7 @@ Its main original goal is to allow Debian package management with `debris` serve
 # What `debut` provides ?
 * Debian package building from usual Debian structure on disk
 * Debian package info extraction
-* Debian package management with `debris` repositories
+* [WIP] Debian package management with `debris` repositories
 
 # General help
 Giving only `-h` arguments give the list of all main options.    
